@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    padding-right: 80px;
+    padding-top: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+main *:not(img) {
+    padding-left: 10px;
+}
+
+body {
+    background-image: url("../imagens/background.jpg");
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color:#ffd30f;
+    position: fixed;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+}
+
+.esquerda {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.direita {
+    display: flex;
+    gap: 25px;
+}
+
+.direita a {
+    color: black;
+}
+
+.esquerda h1 {
+    font-size: 35px;
+}
+
+.esquerda span {
+    font-size: 21px;
+}
+
+h1, h2, h3, th {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+body p, tr, td {
+    font-family:'Times New Roman', Times, serif;
+    text-indent: 1.5em;
+    margin-bottom: 30px;
+    font-size: 20px;
+
+}
+
+
+.textos {
+    margin-top: 14px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+#deusa, #filme, #jogo, #serie, #livro {
+    border: 10px solid #ffd30f;
+    border-radius: 20%;
+}
+
+#sobre_deusa {
+    display: flex;
+}
+
+#intro_deusa {
+    position: relative;
+    top: -30px;
+    right: -30px;
+}
+
+#texto_introdeusa {
+    width: 900px;
+}
+
+#curiosidade {
+    width: 700px;
+    border: 2px solid #000000;
+    background-color: #008a35;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    gap: 10px;
+}
+
+#curiosidade p {
+    position: relative;
+    top: 10px;
+    padding-right: 20px;
+}
+
+#curiosidade h3 {
+    position: relative;
+    top: 10px;
+}
+
+#curiosidade img {
+    position: relative;
+    top: 30px;
+}
+
+#links {
+    background-color: #ab5300;
+    border: 2px solid white;
+    border-radius: 10%;
+    color: white;
+    justify-content: space-between;
+    padding-right: 10px;
+    padding-bottom: 20px;
+    margin-left: 10px;
+}
+
+#links a {
+    color: white;
+}
+
+th {
+    font-size: 30px;
+    text-align: left;
+}
+
+tr td {
+    font-size: 17px;
+}
+
+#ref_table {
+    max-width: 520px;
+}
+
+#ref {
+    border: 2px solid #ab5300;
+    background-color: #EBEBEB;
+}
+
+#ref_table h2 {
+    background-color: #ab5300;
+    color: white;
+    padding: 20px;
+    
+}
+
+#filme_container, #serie_container, #jogo_container, #livro_container{
+    display: flex;
+    margin: 20px;
+    align-items: flex-start;
+}
+
+
+.textos_ref {
+    width: 900px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+
+.textos_ref h2 {
+    margin-top: 70px;
+}
+
+.textos_ref img {
+    margin-right: 20px;
+}
+
+#galeria_1linha, #galeria_2linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    margin: 20px;
+}
+
+#galeria8 {
+    display: flex;
+    justify-content: center;
+}
+
+#galeria img {
+    border-radius: 20%;
+}
+
+.bordaverde {
+    border: 20px solid #008a35;
+    clip-path: polygon(
+    40px 0, 100% 0, 
+    100% calc(100% - 40px), calc(100% - 40px) 100%, 
+    0 100%, 0 40px
+  );
+}
+
+.bordamarrom {
+    border: 20px solid #ab5300;
+    clip-path: polygon(
+    40px 0, 100% 0, 
+    100% calc(100% - 40px), calc(100% - 40px) 100%, 
+    0 100%, 0 40px
+  );
+}
+
+footer {
+    justify-content: flex-end;
+    display: flex;
+}
+
+footer p {
+    position: relative;
+    right: 30px;
+    color: #008a35;
+    font-size: 15px;
+}
